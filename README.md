@@ -12,161 +12,241 @@
 
 ## 目录
 
-### AI 工程
+全文 4 个板块、28 个专题、66 篇文章。板块与小节都带编号，下面按编号顺序阅读即可；想找某一类内容，先看这张总览表再往下跳。
 
-**AI Agent 入门与工程化**
+| 板块 | 专题数 | 文章数 |
+| --- | --- | --- |
+| 1. AI 工程 | 6 | 14 |
+| 2. DeepSeek Harness 剖析 | 6 | 24 |
+| 3. 嵌入式与边缘 AI | 7 | 14 |
+| 4. 具身智能 | 9 | 14 |
+| 合计 | 28 | 66 |
 
-- [从"对话"到"行动"：AI Agent 到底是什么](posts/ai-agent/from-chat-to-action.md)
-  Agent 和聊天机器人差在哪，它由哪些零件组成，ReAct 循环是怎么转起来的。
-- [动手写一个最小 Agent：Function Calling 原理与代码](posts/ai-agent/build-minimal-agent.md)
-  用一段可运行的 Python 代码讲透工具调用的数据流，从单次调用写到多轮循环。
+同一板块内，专题按「入门 → 原理 → 动手」的顺序排，每个专题下的文章也按这个顺序编号。序号标成 `1.2` 这样的小节号，方便在 issue 或聊天里直接指代某一篇。
 
-**MCP 协议实战**
+### 1. AI 工程
 
-- [MCP 是什么：给大模型插上 USB-C](posts/mcp/mcp-intro.md)
-  为什么每个工具都要重写一遍适配代码，MCP 想解决什么，它的三个核心概念。
-- [手把手写一个 MCP Server 与安全避坑](posts/mcp/build-mcp-server.md)
-  基于官方 Python SDK 的完整示例，附提示注入、最小权限、路径穿越的防护清单。
+#### 1.1 AI Agent 入门与工程化（2 篇）
 
-**上下文工程与记忆**
+1. [从"对话"到"行动"：AI Agent 到底是什么](posts/ai-agent/01-from-chat-to-action.md)
+   Agent 和聊天机器人差在哪，它由哪些零件组成，ReAct 循环是怎么转起来的。
+2. [动手写一个最小 Agent：Function Calling 原理与代码](posts/ai-agent/02-build-minimal-agent.md)
+   用一段可运行的 Python 代码讲透工具调用的数据流，从单次调用写到多轮循环。
 
-- [提示词工程不够用了：Context Engineering 入门](posts/context-engineering/context-engineering-intro.md)
-  从"怎么问"到"让它看到什么"，以及 Agent 场景下的四大上下文痛点。
-- [Agent 的记忆系统：短期记忆与长期记忆怎么设计](posts/context-engineering/agent-memory.md)
-  记忆怎么存、怎么取、怎么忘，附一个零依赖的检索示例。
+#### 1.2 MCP 协议实战（2 篇）
 
-**Agentic Engineering 与 Eval**
+1. [MCP 是什么：给大模型插上 USB-C](posts/mcp/01-mcp-intro.md)
+   为什么每个工具都要重写一遍适配代码，MCP 想解决什么，它的三个核心概念。
+2. [手把手写一个 MCP Server 与安全避坑](posts/mcp/02-build-mcp-server.md)
+   基于官方 Python SDK 的完整示例，附提示注入、最小权限、路径穿越的防护清单。
 
-- [从 Vibe Coding 到 Agentic Engineering](posts/agentic-engineering/vibe-coding-to-agentic-engineering.md)
-  凭感觉写代码在生产环境会怎么翻车，以及怎么把 AI 编程变成可验收的工程。
-- [Eval：怎么知道你的 Agent 变好了](posts/agentic-engineering/agent-eval.md)
-  没有评估的迭代就是瞎调，讲清评估的要素、方法学，附一个最小可运行的 Eval。
+#### 1.3 上下文工程与记忆（2 篇）
 
-**Harness 与自进化 Agent**
+1. [提示词工程不够用了：Context Engineering 入门](posts/context-engineering/01-context-engineering-intro.md)
+   从"怎么问"到"让它看到什么"，以及 Agent 场景下的四大上下文痛点。
+2. [Agent 的记忆系统：短期记忆与长期记忆怎么设计](posts/context-engineering/02-agent-memory.md)
+   记忆怎么存、怎么取、怎么忘，附一个零依赖的检索示例。
 
-- [养虾还是养马：两款开源 Agent 的分岔路](posts/harness-agent/openclaw-vs-hermes.md)
-  从 OpenClaw 到 Hermes Agent，两条设计哲学的分岔，以及一套该不该跟风换工具的判断方法。
-- [Harness：决定 Agent 好不好用的，是模型外面那一圈](posts/harness-agent/agent-harness.md)
-  模型能力趋同之后，工具编排、上下文、记忆、反思、护栏怎么组装成胜负手。
-- [Agent 怎么从经验里长出技能：自进化的原理与代价](posts/harness-agent/self-evolving-skills.md)
-  技能沉淀与离线优化怎么工作，以及「经验污染」这个绕不开的反噬。
-- [动手：给 Agent 加一个自进化技能库](posts/harness-agent/hands-on-skill-library.md)
-  零依赖跑通提炼、检索、复用、门禁与回滚，并演示经验污染怎么被拦住。
+#### 1.4 Agentic Engineering 与 Eval（2 篇）
 
-**AGI 与通用智能**
+1. [从 Vibe Coding 到 Agentic Engineering](posts/agentic-engineering/01-vibe-coding-to-agentic-engineering.md)
+   凭感觉写代码在生产环境会怎么翻车，以及怎么把 AI 编程变成可验收的工程。
+2. [Eval：怎么知道你的 Agent 变好了](posts/agentic-engineering/02-agent-eval.md)
+   没有评估的迭代就是瞎调，讲清评估的要素、方法学，附一个最小可运行的 Eval。
 
-- [AGI 到底是什么：一个没有公认定义的目标](posts/agi/what-is-agi.md)
-  几类定义各自的毛病、能力分级，以及围绕它的三场争论。
-- [自进化的 Agent 是通往 AGI 的路吗](posts/agi/is-self-evolving-agent-agi.md)
-  外挂成长与权重级学习的本质区别，以及怎么衡量一个 Agent 有没有真的变好。
+#### 1.5 Harness 与自进化 Agent（4 篇）
 
-### 嵌入式与边缘 AI
+1. [养虾还是养马：两款开源 Agent 的分岔路](posts/harness-agent/01-openclaw-vs-hermes.md)
+   从 OpenClaw 到 Hermes Agent，两条设计哲学的分岔，以及一套该不该跟风换工具的判断方法。
+2. [Harness：决定 Agent 好不好用的，是模型外面那一圈](posts/harness-agent/02-agent-harness.md)
+   模型能力趋同之后，工具编排、上下文、记忆、反思、护栏怎么组装成胜负手。
+3. [Agent 怎么从经验里长出技能：自进化的原理与代价](posts/harness-agent/03-self-evolving-skills.md)
+   技能沉淀与离线优化怎么工作，以及「经验污染」这个绕不开的反噬。
+4. [动手：给 Agent 加一个自进化技能库](posts/harness-agent/04-hands-on-skill-library.md)
+   零依赖跑通提炼、检索、复用、门禁与回滚，并演示经验污染怎么被拦住。
 
-**边缘 AI 入门**
+#### 1.6 AGI 与通用智能（2 篇）
 
-- [边缘 AI 是什么：AI 为什么正在从云端搬到设备端](posts/edge-ai/edge-ai-intro.md)
-  为什么要下沉到端侧，云边端怎么分工，端侧的能力边界在哪。
-- [一个任务该放云端还是端侧：云边端分工的取舍](posts/edge-ai/cloud-or-edge.md)
-  给一套可操作的判断方法，以及端侧过滤、边聚合、云端深处理的分层架构。
+1. [AGI 到底是什么：一个没有公认定义的目标](posts/agi/01-what-is-agi.md)
+   几类定义各自的毛病、能力分级，以及围绕它的三场争论。
+2. [自进化的 Agent 是通往 AGI 的路吗](posts/agi/02-is-self-evolving-agent-agi.md)
+   外挂成长与权重级学习的本质区别，以及怎么衡量一个 Agent 有没有真的变好。
 
-**模型部署与量化**
+### 2. DeepSeek Harness 剖析
 
-- [模型量化入门：为什么 INT8 又快又省](posts/edge-ai/quantization-intro.md)
-  浮点与定点、对称与非对称、per-tensor 与 per-channel，量化省在哪、代价是什么。
-- [动手：把 PyTorch 模型部署到端侧](posts/edge-ai/deploy-model-on-edge.md)
-  从导出 ONNX 到动态/静态量化，跑通链路并对比精度、延迟与体积。
+#### 2.1 DeepSeek Harness 入门（3 篇）
 
-**端侧大模型**
+1. [DeepSeek Harness 是什么：一个把「一切皆插件」做到底的 Agent 外壳](posts/dsh-intro/01-what-is-dsh.md)
+   连 agent 循环本身都是一个可替换的插件，那这个产品还剩什么不变量。
+2. [从 npx 到源码：DeepSeek Harness 跑起来只要三步](posts/dsh-intro/02-run-dsh.md)
+   clone 完先别关终端：三条命令跑起来，再用 `--dump-config` 把 56 个包组的插件树打印出来。
+3. [一句「你好」在 DeepSeek Harness 里走了多远：turn、step 与三层事件](posts/dsh-intro/03-turn-and-step.md)
+   敲下一句话，看它在内部经过认领、装配、请求、工具，最后落成几行只能追加的日志。
 
-- [在设备上跑大模型为什么难：内存墙与带宽瓶颈](posts/edge-ai/on-device-llm.md)
-  端侧 LLM 卡的不是算力而是内存带宽，讲清 KV cache 与 decode 的内存账。
-- [动手：用 llama.cpp 在本地跑一个量化小模型](posts/edge-ai/llama-cpp-hands-on.md)
-  本地跑通一个 GGUF 量化模型，观察内存占用与生成速度。
+#### 2.2 Cordis 与插件化内核（4 篇）
 
-**MCU 与 TinyML**
+1. [DeepSeek Harness 的插件内核：Cordis 的五件事](posts/dsh-cordis/01-cordis-in-five-ideas.md)
+   几百个包，每个 `index.ts` 只有二十行，凭什么撑起一个 Agent。
+2. [五种事件派发：DeepSeek Harness 怎么决定「谁能改道」](posts/dsh-cordis/02-cordis-dispatch-modes.md)
+   一个忘了调 `next()` 的监听者能让整条链路静默失效，五种派发就是五份「谁能改道」的约定。
+3. [一个二进制四种产品：DeepSeek Harness 的 profile、bundle 与 patch](posts/dsh-cordis/03-profiles-bundles-patches.md)
+   同一个可执行文件怎么长出 web、headless、sdk、acp 四种形态，四层 patch 叠出来的。
+4. [动手：给 DeepSeek Harness 写第一个插件](posts/dsh-cordis/04-hands-on-first-plugin.md)
+   从 `apply(ctx)` 三行写起，七步做一个能挂进真实 profile、能被循环看见的插件。
 
-- [TinyML 入门：KB 级内存里怎么跑神经网络](posts/edge-ai/tinyml-intro.md)
-  几百 KB 内存下的取舍：定点运算、算子精简、小网络结构。
-- [动手：在 ESP32 上跑一个关键词唤醒](posts/edge-ai/esp32-keyword-spotting.md)
-  从训练到量化到部署，在几十块钱的开发板上跑通离线唤醒。
+#### 2.3 Harness 脊梁：会话与工具（5 篇）
 
-**嵌入式 AI 的硬件与加速**
+1. [模型看得见的，必须被记下来：DeepSeek Harness 的第一条铁律](posts/dsh-core/01-session-is-the-truth.md)
+   配置能改、插件能换、提示词能重排，只有这一条不让步，理由比纪律本身更有意思。
+2. [会话怎么存：DeepSeek Harness 的代际、迁移链与崩溃自愈](posts/dsh-core/02-session-persistence.md)
+   三个月前的会话，今天还能打开吗，代际文件加一步一包的迁移链是答案。
+3. [系统提示词不是一段字符串：DeepSeek Harness 的一次装配](posts/dsh-core/03-system-prompt-assembly.md)
+   十几个插件、两个子代理、按 scope 收窄的工具集，静态字符串撑不住之后发生了什么。
+4. [一个工具调用要过九道关：DeepSeek Harness 的受控执行流水线](posts/dsh-core/04-tool-execution-pipeline.md)
+   模型说一句「读文件」，背后是快照、身份、策略瀑布、审批、意图门与结果投影。
+5. [动手：给 DeepSeek Harness 加一个自己的工具](posts/dsh-core/05-hands-on-add-a-tool.md)
+   加一个工具要付三份代价：schema、可见范围、界面呈现，缺一件只能在演示里跑。
 
-- [NPU、DSP、GPU：端侧推理到底靠什么加速](posts/edge-ai/npu-dsp-gpu.md)
-  异构计算怎么分工，TOPS 该怎么看，算子支持为什么关键。
-- [选板指南：Jetson / RK3588 / ESP32-S3 怎么选](posts/edge-ai/choose-edge-board.md)
-  按任务、约束和预算选板，附对比表与常见误区。
+#### 2.4 能力接缝与安全（4 篇）
 
-**实时性与算控一体**
+1. [换一个提供者，为什么能换掉整个产品：DeepSeek Harness 的能力接缝](posts/dsh-seams/01-capability-seams.md)
+   四个产品共用一个执行世界，接缝的威力在这里，坑也在这里。
+2. [沙箱与审批：DeepSeek Harness 怎么做到默认拒绝、fail-closed](posts/dsh-seams/02-sandbox-and-approval.md)
+   bash 的参数就是一个字符串，模型写什么就执行什么，边界只能靠三个后端和一套审批划。
+3. [上下文压缩：DeepSeek Harness 什么时候压、压什么、怎么接着跑](posts/dsh-seams/03-context-compaction.md)
+   撞墙有两种撞法，提前估出来和被服务端拒绝，应对方式并不一样。
+4. [子代理与 Agent 团队：DeepSeek Harness 的委托、任务 DAG 与谱系](posts/dsh-seams/04-subagent-and-teams.md)
+   开子代理之前先答一个问题：它和主代理的能力边界到底差在哪。
 
-- [RTOS 与实时性：为什么 AI 和实时控制会打架](posts/edge-ai/rtos-realtime.md)
-  实时性是确定性延迟，不是快；大模型推理为什么进不了控制环。
-- [算控一体：在同一颗芯片上同时跑 AI 和控制](posts/edge-ai/compute-control-unified.md)
-  CPU 跑控制、NPU 跑感知，实时域怎么隔离，数据通路怎么走。
+#### 2.5 外延能力：MCP、模型与扩展（4 篇）
 
-**边缘工程化与安全**
+1. [DeepSeek Harness 怎么接 MCP：外部服务器怎样变成模型手里的工具](posts/dsh-extend/01-mcp-in-dsh.md)
+   一台服务器配置进去就多一组普通工具，取消、权限、结果记录走的还是同一条流水线。
+2. [DeepSeek Harness 的模型接入层：Message、StreamChunk 与适配器契约](posts/dsh-extend/02-llm-layer.md)
+   换模型到底要动哪几个文件，哪些是契约、哪些是实现，流式分片又怎么拼回一条消息。
+3. [让 agent 自己写插件：DeepSeek Harness 的运行期扩展](posts/dsh-extend/03-extensions.md)
+   带版本的插件包、host 与浏览器两半，写代码之前先查获准公开的运行时元数据。
+4. [DeepSeek Harness 的 Skills：技能是可选指令，不是会话事件](posts/dsh-extend/04-skills.md)
+   技能长在文件里，按作用域分层合并，用完即弃，不进模型历史也不破坏重放。
 
-- [边缘设备的 OTA 与模型热更新](posts/edge-ai/edge-ota.md)
-  分发、校验、A/B 分区与回滚，模型热更新和固件更新有什么不同。
-- [边缘安全：安全启动、固件签名与最小权限](posts/edge-ai/edge-security.md)
-  安全启动链、固件验签、设备身份与最小权限的一份可落地清单。
+#### 2.6 产品形态与工程（4 篇）
 
-### 具身智能
+1. [DeepSeek Harness 的界面是怎么拼出来的：client-modules、slots 与 api-gateway](posts/dsh-product/01-web-client.md)
+   浏览器里那套界面本身也是 Cordis 应用，插件图在宿主现算，Slot 到页面上才填内容。
+2. [后台任务与定时：DeepSeek Harness 怎么让 agent 不在场也能干活](posts/dsh-product/02-jobs-schedule.md)
+   任务要扛住进程退出，定时要跨重启，两者对持久化的要求完全不是一回事。
+3. [没有密钥也能测：DeepSeek Harness 的快照回放与质量闸门](posts/dsh-product/03-testing-gates.md)
+   录下真实 transcript 当预期，没有密钥也能跑完整回归；覆盖率是底线，不是目标。
+4. [收尾：把 DeepSeek Harness 改成你自己的 harness](posts/dsh-product/04-build-your-own.md)
+   换模型、做垂直产品、长期维护 fork，三条路分别动哪一层，升级时代价多大。
 
-**具身智能入门**
+### 3. 嵌入式与边缘 AI
 
-- [具身智能入门：机器人是怎么学会干活的](posts/embodied-ai/embodied-ai-intro.md)
-  感知、决策、控制怎么闭环，它和数字世界的 Agent 是什么关系。
+#### 3.1 边缘 AI 入门（2 篇）
 
-**VLA 与三大技术路线**
+1. [边缘 AI 是什么：AI 为什么正在从云端搬到设备端](posts/edge-ai/01-edge-ai-intro.md)
+   为什么要下沉到端侧，云边端怎么分工，端侧的能力边界在哪。
+2. [一个任务该放云端还是端侧：云边端分工的取舍](posts/edge-ai/02-cloud-or-edge.md)
+   给一套可操作的判断方法，以及端侧过滤、边聚合、云端深处理的分层架构。
 
-- [VLA 与三大技术路线：视觉-语言-动作模型、世界模型、本能驱动](posts/embodied-ai/vla-world-model.md)
-  三条路线的原理、取舍与融合趋势。
+#### 3.2 模型部署与量化（2 篇）
 
-**数据与仿真闭环**
+1. [模型量化入门：为什么 INT8 又快又省](posts/edge-ai/03-quantization-intro.md)
+   浮点与定点、对称与非对称、per-tensor 与 per-channel，量化省在哪、代价是什么。
+2. [动手：把 PyTorch 模型部署到端侧](posts/edge-ai/04-deploy-model-on-edge.md)
+   从导出 ONNX 到动态/静态量化，跑通链路并对比精度、延迟与体积。
 
-- [数据与仿真闭环：具身智能为什么卡在数据上](posts/embodied-ai/data-simulation-loop.md)
-  仿真与真机数据的取舍，数据闭环是怎么回事。
+#### 3.3 端侧大模型（2 篇）
 
-**具身学习**
+1. [在设备上跑大模型为什么难：内存墙与带宽瓶颈](posts/edge-ai/05-on-device-llm.md)
+   端侧 LLM 卡的不是算力而是内存带宽，讲清 KV cache 与 decode 的内存账。
+2. [动手：用 llama.cpp 在本地跑一个量化小模型](posts/edge-ai/06-llama-cpp-hands-on.md)
+   本地跑通一个 GGUF 量化模型，观察内存占用与生成速度。
 
-- [模仿学习：机器人怎么从示教里学会动作](posts/embodied-ai/imitation-learning.md)
-  行为克隆为什么十分钟讲得完却很难用好：分布偏移、多模态动作分布与对策。
-- [强化学习在机器人上为什么这么难](posts/embodied-ai/rl-for-robots.md)
-  样本效率、奖励设计、真机试错的代价，以及模仿打底、强化精修的组合。
-- [动手：从示教数据训练一个抓取策略](posts/embodied-ai/hands-on-imitation-policy.md)
-  合成示教数据训练一个小策略，用开环与闭环对照看复合误差。
+#### 3.4 MCU 与 TinyML（2 篇）
 
-**身体与操作**
+1. [TinyML 入门：KB 级内存里怎么跑神经网络](posts/edge-ai/07-tinyml-intro.md)
+   几百 KB 内存下的取舍：定点运算、算子精简、小网络结构。
+2. [动手：在 ESP32 上跑一个关键词唤醒](posts/edge-ai/08-esp32-keyword-spotting.md)
+   从训练到量化到部署，在几十块钱的开发板上跑通离线唤醒。
 
-- [机器人的动作空间与运动规划](posts/embodied-ai/action-space-motion-planning.md)
-  关节空间与笛卡尔空间、逆运动学，以及路径与轨迹规划的区别。
-- [抓取与灵巧操作：手怎么把东西拿稳](posts/embodied-ai/grasping-dexterous-manipulation.md)
-  形封闭与力封闭、抓取检测，以及灵巧手和触觉为什么绕不过去。
+#### 3.5 嵌入式 AI 的硬件与加速（2 篇）
 
-**仿真到真机**
+1. [NPU、DSP、GPU：端侧推理到底靠什么加速](posts/edge-ai/09-npu-dsp-gpu.md)
+   异构计算怎么分工，TOPS 该怎么看，算子支持为什么关键。
+2. [选板指南：Jetson / RK3588 / ESP32-S3 怎么选](posts/edge-ai/10-choose-edge-board.md)
+   按任务、约束和预算选板，附对比表与常见误区。
 
-- [Sim2Real：仿真里练好的技能，为什么到了真机就废](posts/embodied-ai/sim2real.md)
-  落差从哪来，域随机化、系统辨识与真机微调各自解决什么。
-- [动手：用 MuJoCo 搭一个仿真训练闭环](posts/embodied-ai/mujoco-training-loop.md)
-  零依赖跑通环境、采样、训练、评估的闭环，再看怎么换成 MuJoCo。
+#### 3.6 实时性与算控一体（2 篇）
 
-**端侧实时控制**
+1. [RTOS 与实时性：为什么 AI 和实时控制会打架](posts/edge-ai/11-rtos-realtime.md)
+   实时性是确定性延迟，不是快；大模型推理为什么进不了控制环。
+2. [算控一体：在同一颗芯片上同时跑 AI 和控制](posts/edge-ai/12-compute-control-unified.md)
+   CPU 跑控制、NPU 跑感知，实时域怎么隔离，数据通路怎么走。
 
-- [端侧实时控制：为什么大模型进不了控制环](posts/embodied-ai/on-device-realtime-control.md)
-  控制环只有几毫秒，分层架构怎么把慢规划与快控制分开。
+#### 3.7 边缘工程化与安全（2 篇）
 
-**具身系统工程**
+1. [边缘设备的 OTA 与模型热更新](posts/edge-ai/13-edge-ota.md)
+   分发、校验、A/B 分区与回滚，模型热更新和固件更新有什么不同。
+2. [边缘安全：安全启动、固件签名与最小权限](posts/edge-ai/14-edge-security.md)
+   安全启动链、固件验签、设备身份与最小权限的一份可落地清单。
 
-- [机器人的软件栈：ROS 2、实时中间件与数据流](posts/embodied-ai/robot-software-stack.md)
-  话题、服务、动作怎么选，QoS 与实时域怎么共存。
-- [安全与人机协作：机器人怎么保证不伤人](posts/embodied-ai/safety-human-robot.md)
-  五层安全设计、三种协作模式，以及为什么安全逻辑不能交给大模型。
+### 4. 具身智能
 
-**具身评测**
+#### 4.1 具身智能入门（1 篇）
 
-- [具身评测：怎么衡量一个机器人模型的好坏](posts/embodied-ai/embodied-eval.md)
-  评测难在哪，几类基准，以及怎么设计自己的评测。
+1. [具身智能入门：机器人是怎么学会干活的](posts/embodied-ai/01-embodied-ai-intro.md)
+   感知、决策、控制怎么闭环，它和数字世界的 Agent 是什么关系。
+
+#### 4.2 VLA 与三大技术路线（1 篇）
+
+1. [VLA 与三大技术路线：视觉-语言-动作模型、世界模型、本能驱动](posts/embodied-ai/02-vla-world-model.md)
+   三条路线的原理、取舍与融合趋势。
+
+#### 4.3 数据与仿真闭环（1 篇）
+
+1. [数据与仿真闭环：具身智能为什么卡在数据上](posts/embodied-ai/03-data-simulation-loop.md)
+   仿真与真机数据的取舍，数据闭环是怎么回事。
+
+#### 4.4 具身学习（3 篇）
+
+1. [模仿学习：机器人怎么从示教里学会动作](posts/embodied-ai/04-imitation-learning.md)
+   行为克隆为什么十分钟讲得完却很难用好：分布偏移、多模态动作分布与对策。
+2. [强化学习在机器人上为什么这么难](posts/embodied-ai/05-rl-for-robots.md)
+   样本效率、奖励设计、真机试错的代价，以及模仿打底、强化精修的组合。
+3. [动手：从示教数据训练一个抓取策略](posts/embodied-ai/06-hands-on-imitation-policy.md)
+   合成示教数据训练一个小策略，用开环与闭环对照看复合误差。
+
+#### 4.5 身体与操作（2 篇）
+
+1. [机器人的动作空间与运动规划](posts/embodied-ai/07-action-space-motion-planning.md)
+   关节空间与笛卡尔空间、逆运动学，以及路径与轨迹规划的区别。
+2. [抓取与灵巧操作：手怎么把东西拿稳](posts/embodied-ai/08-grasping-dexterous-manipulation.md)
+   形封闭与力封闭、抓取检测，以及灵巧手和触觉为什么绕不过去。
+
+#### 4.6 仿真到真机（2 篇）
+
+1. [Sim2Real：仿真里练好的技能，为什么到了真机就废](posts/embodied-ai/09-sim2real.md)
+   落差从哪来，域随机化、系统辨识与真机微调各自解决什么。
+2. [动手：用 MuJoCo 搭一个仿真训练闭环](posts/embodied-ai/10-mujoco-training-loop.md)
+   零依赖跑通环境、采样、训练、评估的闭环，再看怎么换成 MuJoCo。
+
+#### 4.7 端侧实时控制（1 篇）
+
+1. [端侧实时控制：为什么大模型进不了控制环](posts/embodied-ai/11-on-device-realtime-control.md)
+   控制环只有几毫秒，分层架构怎么把慢规划与快控制分开。
+
+#### 4.8 具身系统工程（2 篇）
+
+1. [机器人的软件栈：ROS 2、实时中间件与数据流](posts/embodied-ai/12-robot-software-stack.md)
+   话题、服务、动作怎么选，QoS 与实时域怎么共存。
+2. [安全与人机协作：机器人怎么保证不伤人](posts/embodied-ai/13-safety-human-robot.md)
+   五层安全设计、三种协作模式，以及为什么安全逻辑不能交给大模型。
+
+#### 4.9 具身评测（1 篇）
+
+1. [具身评测：怎么衡量一个机器人模型的好坏](posts/embodied-ai/14-embodied-eval.md)
+   评测难在哪，几类基准，以及怎么设计自己的评测。
 
 ### 接下来打算写
 
